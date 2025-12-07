@@ -1,0 +1,142 @@
+#divofhead{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    width: 200px;
+    height: auto;
+}
+
+
+h1{
+    text-align: center;
+}
+.container{
+    border: solid black 1px;
+    min-height: 50vh;
+    width: 80%;
+    margin: auto;
+    background-color:rgb(18, 109, 169);
+    border-width: 3px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px grey;
+}
+#body{
+    background-image: 
+    url(/materials/final\ blue\ background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+}
+.messageleft{
+    display: flex;
+    float: left;
+    background-color: aliceblue;
+    border-style: hidden;
+    padding: 3px;
+    border-radius:8px;
+    float: left;
+}
+.messageright{
+    display: flex;
+    float: right;
+    background-color: lightgreen;
+    border-style: hidden;
+    padding: 3px;
+    border-radius:8px;
+    float: right;
+}
+.send{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: nowrap;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+/* base message styling used by JS append() */
+.message{
+    margin: 6px;
+    padding: 4px 6px;
+    border-radius: 8px;
+    display: inline-block;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+/* center/notification message (join/leave) */
+.messagecenter{
+    display: block;
+    margin: 8px auto;
+    background-color: #f0f0f0;
+    color: #333;
+    float: center;
+    text-align: center;
+    width: fit-content;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+/* ensure floated messages are contained */
+.container::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+/* make left/right bubbles clear previous floats so each message sits on its own row */
+.messageleft{
+    float: left;
+    clear: both;
+}
+.messageright{
+    float: right;
+    clear: both;
+}
+#messageInput{
+    width: 450px;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    padding: 5px;
+    font-size: 16px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    max-width: 500px;
+}
+#sendButton{
+    flex-shrink: 0;
+    flex-grow: 0;
+    height: 35px;
+    width: 60px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(34, 127, 141);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Clear button placed to the right of send and styled similarly */
+#clearButton{
+    position: relative;
+    left: -4px;
+    height: 35px;
+    width: 60px;
+    border-radius: 5px;
+    border: none;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+#clearButton:hover{ background-color: #d94a3a; }
