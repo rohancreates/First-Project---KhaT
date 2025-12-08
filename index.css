@@ -3,7 +3,7 @@
     margin-left: auto;
     margin-right: auto;
     align-items: center;
-    width: 200px;
+    width: 300px;
     height: auto;
 }
 
@@ -17,13 +17,13 @@ h1{
     width: 80%;
     margin: auto;
     background-color:rgb(18, 109, 169);
-    border-width: 3px;
+    border-width: 1px;
     border-radius: 5px;
     box-shadow: 2px 2px 10px grey;
 }
 #body{
     background-image: 
-    url(/materials/final\ blue\ background.jpg);
+    url(/First-Project---KhaT/materials/final\ blue\ background.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -140,3 +140,12 @@ h1{
     cursor: pointer;
 }
 #clearButton:hover{ background-color: #d94a3a; }
+
+#footer{
+    display: block;
+    float: right;
+    margin-right: 10px;
+    color: white;
+font-family: 'Bitcount Prop Single', monospace;
+text-shadow: 2px 2px 4px #000000;
+}
